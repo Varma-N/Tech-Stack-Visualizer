@@ -1,6 +1,6 @@
 
-<svg width="500" height="238" xmlns="http://www.w3.org/2000/svg">
-<rect width="500" height="238" rx="12" fill="#0f1724"/>
+<svg width="500" height="270" xmlns="http://www.w3.org/2000/svg">
+<rect width="500" height="270" rx="12" fill="#0f1724"/>
 
 <!-- Title -->
 <text x="20" y="32" fill="#7aa2ff" 
@@ -12,8 +12,8 @@
 <circle cx="26" cy="64" r="5" fill="#DA5B0B" />
 <text x="50" y="68" fill="white" font-size="13" font-family="Segoe UI,Roboto,Helvetica,Arial">Jupyter Notebook</text>
 <rect x="160" y="60" width="270" height="12" rx="7" fill="#0b1220"/>
-<rect x="160" y="60" width="225.396" height="12" rx="7" fill="#DA5B0B"/>
-<text x="445" y="70" fill="#bfe6ff" font-size="12" font-family="Segoe UI,Roboto,Helvetica,Arial">83.48%</text>
+<rect x="160" y="60" width="223.56" height="12" rx="7" fill="#DA5B0B"/>
+<text x="445" y="70" fill="#bfe6ff" font-size="12" font-family="Segoe UI,Roboto,Helvetica,Arial">82.80%</text>
 <circle cx="26" cy="96" r="5" fill="#3572A5" />
 <text x="50" y="100" fill="white" font-size="13" font-family="Segoe UI,Roboto,Helvetica,Arial">Python</text>
 <rect x="160" y="92" width="270" height="12" rx="7" fill="#0b1220"/>
@@ -22,11 +22,16 @@
 <circle cx="26" cy="128" r="5" fill="#E34C26" />
 <text x="50" y="132" fill="white" font-size="13" font-family="Segoe UI,Roboto,Helvetica,Arial">HTML</text>
 <rect x="160" y="124" width="270" height="12" rx="7" fill="#0b1220"/>
-<rect x="160" y="124" width="9.126" height="12" rx="7" fill="#E34C26"/>
-<text x="445" y="134" fill="#bfe6ff" font-size="12" font-family="Segoe UI,Roboto,Helvetica,Arial">3.38%</text>
+<rect x="160" y="124" width="9.072" height="12" rx="7" fill="#E34C26"/>
+<text x="445" y="134" fill="#bfe6ff" font-size="12" font-family="Segoe UI,Roboto,Helvetica,Arial">3.36%</text>
 <circle cx="26" cy="160" r="5" fill="#6b7280" />
 <text x="50" y="164" fill="white" font-size="13" font-family="Segoe UI,Roboto,Helvetica,Arial">Other</text>
 <rect x="160" y="156" width="270" height="12" rx="7" fill="#0b1220"/>
-<rect x="160" y="156" width="6.642" height="12" rx="7" fill="#6b7280"/>
-<text x="445" y="166" fill="#bfe6ff" font-size="12" font-family="Segoe UI,Roboto,Helvetica,Arial">2.46%</text>
+<rect x="160" y="156" width="5.183999999999999" height="12" rx="7" fill="#6b7280"/>
+<text x="445" y="166" fill="#bfe6ff" font-size="12" font-family="Segoe UI,Roboto,Helvetica,Arial">1.92%</text>
+<circle cx="26" cy="192" r="5" fill="#f1e05a" />
+<text x="50" y="196" fill="white" font-size="13" font-family="Segoe UI,Roboto,Helvetica,Arial">JavaScript</text>
+<rect x="160" y="188" width="270" height="12" rx="7" fill="#0b1220"/>
+<rect x="160" y="188" width="3.375" height="12" rx="7" fill="#f1e05a"/>
+<text x="445" y="198" fill="#bfe6ff" font-size="12" font-family="Segoe UI,Roboto,Helvetica,Arial">1.25%</text>
 </svg>
